@@ -5,6 +5,14 @@
   --foreground: #171717;
 }
 
+body {
+  font-family: var(--font-unbounded), sans-serif;
+}
+
+@theme {
+  --font-unbounded: var(--font-unbounded);
+}
+
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
